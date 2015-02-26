@@ -1,7 +1,7 @@
 ######  APEX Basics
 
 ```
-/* List is an ordered collection */
+/* List is an ordered collection, allows duplicates */
 
 // One of defining a list and getting the values
 LIST<String> pos = new LIST<String>{'First','Second','Third'};
