@@ -1,6 +1,6 @@
 APEX Basics
 
-
+```
 /* List is an ordered collection */
 
 // One of defining a list and getting the values
