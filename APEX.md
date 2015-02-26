@@ -26,7 +26,8 @@ for(String s:colors)
 ```
 /* Set is an unordered collection, do not allow duplicates */
 
-// One way of defining set and checking the values. There is not get method in Set class
+// One way of defining set and checking the values.
+//There is not get method in Set class
 Set<String> teams = new Set<String>{'A Team','B Team','C Team'};
 system.debug(teams.contains('A Team'));
 system.debug(teams.contains('B Team'));
