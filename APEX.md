@@ -21,3 +21,22 @@ for(String s:colors)
 {
     system.debug(s);
 }
+```
+
+```
+/* Set is an unordered collection, do not allow duplicates */
+
+// One way of defining set and checking the values. There is not get method in Set class
+Set<String> teams = new Set<String>{'A Team','B Team','C Team'};
+system.debug(teams.contains('A Team'));
+system.debug(teams.contains('B Team'));
+system.debug(teams.contains('C Team'));
+
+// One way of defining set and adding values. Use for loop to check the values.
+
+Set<String> players = new Set<String>();
+for (Integer i = 0;i<5;i++)
+{
+    players.add('Player '+i);
+}
+system.debug('Size'+players.size());
