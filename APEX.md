@@ -40,3 +40,21 @@ for (Integer i = 0;i<5;i++)
     players.add('Player '+i);
 }
 system.debug('Size'+players.size());
+```
+
+```
+/* Maps are key value pairs where each unique key is mapped to a value */
+
+Map<Integer,String> StudentMap = new Map<Integer,String>();
+studentMap.put(1,'First');
+studentMap.put(2,'Second');
+studentMap.put(3,'Three');
+studentMap.put(4,'Fourth');
+system.debug('List of key'+studentMap.keySet());
+system.debug('List of values'+studentMap.values());
+
+for (Integer i=1;i<=studentMap.size();i++)
+{
+    system.debug(studentMap.get(i));
+}
+```
